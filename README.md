@@ -31,7 +31,9 @@ Proyecto desarrollado por Santiago Pacheco Moreno utilizando Python y almacenami
 3. Ejecutar:
 
 ´´´bash
+
 Python "Inventario json.py" 
+
 ´´´
 
 ## Autor
