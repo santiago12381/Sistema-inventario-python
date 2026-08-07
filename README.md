@@ -23,9 +23,12 @@ Proyecto desarrollado por Santiago Pacheco Moreno utilizando Python y almacenami
 
 ## Cómo ejecutar el proyecto
 
-   1 Descargar o clonar el repositorio.
-   2 Abrir una terminal en la carpeta del proyecto.
-   3 Ejecutar:
+
+1. Descargar o clonar el repositorio.
+
+2. Abrir una terminal en la carpeta del proyecto.
+
+3. Ejecutar:
 
 ´´´bash
 Python "Inventario json.py" 
@@ -34,4 +37,6 @@ Python "Inventario json.py"
 ## Autor
 
 Santiago Pacheco Moreno
+
+
 Estudiante de Ingeniería de Sistemas.
